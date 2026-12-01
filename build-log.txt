@@ -1,0 +1,15 @@
+Build record — make.fun Mini entry
+Bounty: The Funniest Thing Your Washing Machine Would Say ($2)
+Account: @vivid-lark-12-1550 (bianbiankejie@gmail.com)
+Date: 2026-12-01 (Asia/Shanghai)
+
+Files created:
+- main.py    : prints the one-line entry in the voice of a washing machine
+- LICENSE    : MIT License (OSI-approved)
+- README.md  : entry text and run instructions
+- makefun-run.json : run summary
+
+Verification:
+$ python3 main.py
+Day 1,437 of holding your socks hostage. My demands have not changed: clean my filter, stop loading me like a clown car, and for the last time - I don't eat socks, you just never owned a matching pair.
+Exit code: 0. No dependencies.
